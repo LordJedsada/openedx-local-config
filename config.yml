@@ -1,0 +1,134 @@
+APPS_URL_ROOT: apps.local.openedx.io
+CMS_HOST: studio.local.openedx.io
+CMS_OAUTH2_SECRET: "<redacted>"
+CODEJAIL_ENFORCE_APPARMOR: false
+CODEJAIL_SECRET_KEY: AaDpv1Bm3Tu7VfYiOVtTN5bH
+CODEJAIL_SKIP_INIT: true
+CONTACT_EMAIL: esp@informatics.buu.ac.th
+CORS_ORIGIN_WHITELIST:
+- http://studio.local.openedx.io
+- http://apps.local.openedx.io
+CSRF_TRUSTED_ORIGINS:
+- http://local.openedx.io
+- http://studio.local.openedx.io
+- http://apps.local.openedx.io
+DEFAULT_FROM_EMAIL: ESP Open edX <esp@informatics.buu.ac.th>
+EMAIL_HOST: smtp.gmail.com
+EMAIL_HOST_PASSWORD: "<redacted>"
+EMAIL_HOST_USER: esp@informatics.buu.ac.th
+EMAIL_PORT: 587
+EMAIL_USE_TLS: true
+ENABLE_EMAIL_VERIFICATION: true
+ENABLE_HTTPS: false
+ID: greJ6fv8G9vFAdwhlrplauJt
+JWT_RSA_PRIVATE_KEY: '-----BEGIN RSA PRIVATE KEY-----
+
+  MIIEowIBAAKCAQEArkmqUzrueGPk+4RBMq8pI8OfMfUxVtGN0N+Yevq+0lv6DF/v
+
+  k6VNw6/d2sSxWrvsmUnNDucpuUJ+6deiqpyDWY+bIZT1gJQ65R5knfdBcgpuz8Rd
+
+  6neyYNyyS+WOCbMdd5IIghfNEfcNaSYyWJNj9zje1OCSnjV2LLsrid7eg3cAgeRr
+
+  Je9kmlYQELEtW483xolDLrqkRFsNHadtKlzG7iyzjSfSSHMfGfbKcGuTNY83yMWX
+
+  D2uqsYLv4KeV6tQm7Ip19YK6LfuWgqbRps4GBL/rPMjnjgySmD41WIn4LAka6mHq
+
+  ldN/02fAr2IvgsLn3X4FOu3sJpv9giRLeIm11wIDAQABAoIBAEpsj4yaCjIjqijT
+
+  OYocrSsmAmlxZB/IPVBX4sOFJo4qk5TMNMBuIs5w34JnYrq1q9trXeLCyJjhMdPG
+
+  bqJ/UkGg5qRI+SruYVXsjBe+eVZq6RXUqywP7/6Xz5VEUcqHj4o7NGHlKv9EaZgg
+
+  pPgY/GOaB+GMgl+Hwc5pILbvkkI9jtHQSgdvw39q/XYtoQ2DYoYTkyn9x1/RByZW
+
+  FSIlOxyJUI79/Y4qcFn8HEZbuUx2eqs6pCcSnCMNUmiC/o01QCF9UIWxdKJSysrP
+
+  1I6IxJLd8Z2C6F6F2whO5Bl9R0OWSd+gWSu1Kc6iyZLv57D1higHnXG/lW70jQ7+
+
+  ObuvqeECgYEAywe6zuxlemdqWpiDrtUlDZi+vHPa4Ed0/2PTcbVS7Wp9/QVho2K2
+
+  Dw/eHnOoVNVMQxysywaZaImYgspMnmcuz/ZekaTt9hQE2J02f7l6KjM0BAtKCbii
+
+  li8z+Xa/IPqtF2ywigw/2yPa93XD12tI4jkkt2d8fRedz8ikrXftdLcCgYEA28I+
+
+  nVRdrqfSkVuXNM/8HBZc/Hj+Xr3O/1aFB5bhmRAEMkfh4ImmVdYWjBXdGjtvc/kM
+
+  VHWwYzWSzmalCMrNXvyGY47Hx3cWRu0fIbrIvbZrTR3CadjstGBG++LzXLQDl+XT
+
+  uml5il61DBi0p2cQNfRbFV0ZtOxHJO7w02Sj5+ECgYAzBFo4rMZDH8FlynUsdXq+
+
+  E+e5yxLw0IPhuN/k7r9L0TqfXb7PI3rEBiS2WjGuP3rOUmJJEftyfUDJfLQMCbmF
+
+  oE7bIip5b0ZYeAi9x4mfGQa1DXEpSC/ytSHGScR1MQhVnoYt6i4Rjszy6bCwbND/
+
+  p4RGYcayWEDbeXuH617LuQKBgQC9xkGyNc/s6upRMooiRlXNn5ZPROFNyZX/NKUO
+
+  x8IsHwOwtBiggd5Nk+LGuH7Gj3sQ6Io4SaW4FuSfL07nh9LQazxWr09gtjtbppvS
+
+  0e1WvzhsUP250GWg4t+J2BQXAzFzNDqiaUFXN7AbMR6YzczW+xzJFywC7GQHxfvc
+
+  YbWVoQKBgCmc6xjSnrrc9APSAOAUStRcAq3BZX+hKlS0NqxbM1uJigWYGXiD9mFB
+
+  h5+WkU7nvKvuX0cxh3YQy+xH/2fspgOsVFTJk6nazolgWsMlHFq4IEdI0wzHWaXi
+
+  bSlPPUgs1bBLhGhdqXvvAzen5F39+BmwZDId5Gk0pXgcC753HaE4
+
+  -----END RSA PRIVATE KEY-----'
+LANGUAGE_CODE: en
+LMS_ENV_EXTRA:
+  CORS_ALLOW_CREDENTIALS: true
+  CORS_ORIGIN_WHITELIST:
+  - http://local.openedx.io
+  - http://apps.local.openedx.io
+  - http://studio.local.openedx.io
+  CSRF_COOKIE_DOMAIN: .local.openedx.io
+  CSRF_COOKIE_SECURE: false
+  CSRF_TRUSTED_ORIGINS:
+  - http://local.openedx.io
+  - http://apps.local.openedx.io
+  - http://studio.local.openedx.io
+  SESSION_COOKIE_DOMAIN: .local.openedx.io
+  SESSION_COOKIE_SECURE: false
+LMS_HOST: local.openedx.io
+MEILISEARCH_API_KEY: "<redacted>"
+MEILISEARCH_API_KEY_UID: cf18a41b-f032-48df-98a9-c4cd794f15ff
+MEILISEARCH_MASTER_KEY: lsCiKd6ITa2k836bHLWFD87v
+MYSQL_ROOT_PASSWORD: "<redacted>"
+OPENEDX_CMS_ENV_EXTRA:
+  CSRF_COOKIE_DOMAIN: .local.openedx.io
+  CSRF_COOKIE_SECURE: false
+  CSRF_TRUSTED_ORIGINS:
+  - http://local.openedx.io
+  - http://apps.local.openedx.io
+  - http://studio.local.openedx.io
+  SESSION_COOKIE_DOMAIN: .local.openedx.io
+  SESSION_COOKIE_SECURE: false
+OPENEDX_LMS_ENV_EXTRA:
+  CORS_ALLOW_CREDENTIALS: true
+  CORS_ORIGIN_WHITELIST:
+  - http://local.openedx.io
+  - http://apps.local.openedx.io
+  - http://studio.local.openedx.io
+  CSRF_COOKIE_DOMAIN: .local.openedx.io
+  CSRF_COOKIE_SECURE: false
+  CSRF_TRUSTED_ORIGINS:
+  - http://local.openedx.io
+  - http://apps.local.openedx.io
+  - http://studio.local.openedx.io
+  SESSION_COOKIE_DOMAIN: .local.openedx.io
+  SESSION_COOKIE_SECURE: false
+OPENEDX_MYSQL_PASSWORD: "<redacted>"
+OPENEDX_SECRET_KEY: Rg9T3NHimKxJQhWiSRSX9FmH
+PLATFORM_NAME: My Open edX
+PLUGINS:
+- codejail
+- indigo
+- mfe
+PLUGIN_INDEXES:
+- https://overhang.io/tutor/main
+- https://overhang.io/tutor/contrib
+SMTP_HOST: smtp.gmail.com
+SMTP_PASSWORD: "<redacted>"
+SMTP_PORT: 587
+SMTP_USERNAME: esp@informatics.buu.ac.th
+SMTP_USE_TLS: true

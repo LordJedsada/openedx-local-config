@@ -1,0 +1,14 @@
+# Sensitive or large/generated files
+*.db
+*.log
+*.tar.gz
+*.zip
+__pycache__/
+.env
+.env.*
+secrets*
+*password*
+*secret*
+# tutor templates that may contain secrets
+env/apps/*/*private*
+env/apps/*/*secrets*
